@@ -1,0 +1,41 @@
+{% extends 'index.html' %}
+
+{% block content %}
+{% load static %}
+<div class="container">
+    <div class="row">
+        <div class="col-md-6 offset-md-3">
+            <br><br><br><br>
+            <div class="card my-5" style="background-color: #f0f8ff;">
+
+                <form class="card-body cardbody-color p-lg-5" method="POST">
+                    {% csrf_token %}
+                    <div class="text-center">
+                        <h2>Create an Account</h2>
+                    </div>
+                    <div class="mb-3">
+                        <input type="text" class="form-control" id="username" aria-describedby="emailHelp" 
+                        placeholder="name" name = "name">
+                    </div>
+                    <div class="mb-3">
+                        <input type="text" class="form-control" id="email" aria-describedby="emailHelp" 
+                        placeholder="email" name="email">
+                    </div>
+                    <div class="mb-3">
+                        <input type="password" class="form-control" id="password" name="password"
+                        placeholder="password">
+                    </div>
+                    <div class="text-center">
+                        <button type="submit" class="btn btn-color px-5 mb-5 w-100"
+                        value="login">Login</button>
+                    </div>
+                    <div id="emailhelp" class="form-text text-center mb-5 text-dark">
+                        Have you already an account?
+                        <a href="/login" class="text-dark fw-bold">login </a>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}

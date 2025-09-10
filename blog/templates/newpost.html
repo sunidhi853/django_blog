@@ -1,0 +1,20 @@
+{% extends 'index.html' %}
+{% block content %}
+    <form method="post">
+        {% csrf_token %}
+        <div class="container custom-container" style="max-width: 1250px;">
+            <br><br>
+            <h1 class="fw-bold">Make a new post</h1>
+            <br><br>
+            <div class="mb-3">
+                <h3><label for="exmpaleInputEmail" class="form-label">Heading/title</label></h3>
+                <input type="text" class="form-control" id="ExapmleInputText" aria-describedby="emailHelp" name="title">
+            </div>
+            <div class="form-group">
+                <h3><label for="exmpaleFormControlTextarea3">Content</label></h3>
+                <textarea class="form-control" id="exmpaleFormControlTextarea3" rows="7" name="content"></textarea>
+            </div>
+            <input class="btn btn-outline-primary" type="submit" value="Post">
+        </div> 
+    </form>
+{% endblock %}
